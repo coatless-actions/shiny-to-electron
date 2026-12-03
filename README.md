@@ -42,12 +42,12 @@ That is it. Each runner produces a platform-specific installer as a workflow art
 | `arch` | `x64` or `arm64` | derived from `runner.arch` |
 | `destdir` | Build output directory | `'build'` |
 | `node-version` | Node.js version to install | `'22'` |
-| `r-version` | R version to install (`release`, `devel`, `oldrel`, or specific) | `'release'` |
+| `r-version` | R version to install (`release`, `devel`, `oldrel`, or specific). shinyelectron needs R 4.5.0 or newer. | `'release'` |
 | `python-version` | Python version (used only for `py-shiny` apps) | `'3.12'` |
 | `sign` | Code-sign the build (`'true'` or `'false'`) | `'false'` |
 | `artifact-name` | Name for the uploaded artifact | `<app-name>-<platform>-<arch>` |
 | `upload-artifact` | Upload the build as a workflow artifact (`'true'` or `'false'`) | `'true'` |
-| `shinyelectron-source` | Remotes-style source spec for the `shinyelectron` R package. Pin a tag or branch with `@v0.2.0` or `@some-branch`. Switch to `any::shinyelectron` once a CRAN release is available. | `'github::coatless-rpkg/shinyelectron'` |
+| `shinyelectron-source` | Remotes-style source spec for the `shinyelectron` R package. Use `github::coatless-rpkg/shinyelectron` for the development version. Pin a tag or branch with `@v0.3.0` or `@some-branch`. | `'any::shinyelectron'` (CRAN) |
 
 ## Outputs
 
